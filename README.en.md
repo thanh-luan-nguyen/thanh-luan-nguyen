@@ -12,10 +12,11 @@
 
 ## 👨‍💻 About me
 
-- Worked in business operations from 2019, then moved into software engineering in 2022.
+- Software engineer since 2022.
 - Currently a sub-leader (team of 6) on a Japanese municipal-government system standardization project.
-- Handled an on-premises → AWS (EC2, S3, RDS) migration, from design and environment build through testing and production cutover.
+- Handled an on-premises → AWS (EC2, S3, RDS) migration, covering design, development, environment build, testing and production release.
 - Day to day: unit to acceptance testing, incident investigation and recovery, and handling inquiries.
+- I also build agents and automate work with Claude Code and the Claude API.
 - My work is mostly backend, and I want to grow toward frontend and mobile as well.
 
 ## 💼 Experience
