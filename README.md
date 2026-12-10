@@ -1,43 +1,58 @@
-<h1 align="center">Hi, I'm Luan (Nguyen Thanh Luan) 👋</h1>
-<h3 align="center">Software Engineer · Backend & Cloud (AWS) · Tokyo, Japan</h3>
-<p align="center">こんにちは！日本在住のソフトウェアエンジニアです。</p>
+<p align="right"><b>日本語</b> | <a href="README.en.md">English</a></p>
+
+<h1 align="center">グエン・タイン・ルアン（Nguyen Thanh Luan）</h1>
+<h3 align="center">Software Engineer · Backend & Cloud (AWS) · 千葉</h3>
 <p align="center">
-  🇻🇳 Vietnamese (native) · 🇯🇵 Japanese (business, JLPT N1) · 🇬🇧 English (professional, IELTS 7.5)
+  🇯🇵 日本語（ビジネス・JLPT N1） · 🇬🇧 英語（IELTS 7.5） · 🇻🇳 ベトナム語（母語）
 </p>
 <p align="center">
   <a href="mailto:thanhluannguyenxyz@gmail.com"><img src="https://img.shields.io/badge/Email-thanhluannguyenxyz%40gmail.com-05122A?style=flat&logo=gmail"/></a>
   <!-- <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Profile-05122A?style=flat&logo=linkedin"/></a> -->
 </p>
 
-## 👨‍💻 About me
+## 👨‍💻 自己紹介
 
-- Software engineer in Japan since 2022, after starting my career in business operations in 2019.
-- Currently a **sub-leader (team of 6)** on a Japanese municipal-government system standardization program, working on systems that handle My Number (national ID) data.
-- Took part in an **on-premises → AWS migration** (EC2, S3, RDS): approach design, environment build, migration testing and production cutover.
-- Day-to-day: incident investigation and recovery, Oracle data migration, batch operation design, and coordination with municipal staff.
-- I automate repetitive work with **Python** (e.g. scripts that parse and cross-check Excel/XML design documents).
-- AI tools are part of my daily workflow: **Claude / Claude Code**, Microsoft 365 Copilot, and **Copilot Studio agents** I built on top of internal docs for first-line Q&A.
+- 2019年から事務・業務管理の仕事をしたあと、2022年にITエンジニアへ転職しました。
+- 現在は自治体システム標準化（団体内統合宛名機能）の案件で、6名チームのサブリーダーをしています。
+- オンプレミスからAWS（EC2・S3・RDS）への移行を担当し、設計・構築・検証から本番切替まで関わりました。
+- 普段の業務は、単体〜受入テスト、障害の切り分けと復旧、問い合わせ対応などです。
+- 業務ではバックエンド中心ですが、フロントエンドやモバイルにも幅を広げていきたいと考えています。
 
-## 💼 Experience
+## 💼 職歴
 
-| Period | Company | Role & work |
+| 期間 | 会社 | 担当・技術 |
 | --- | --- | --- |
-| 2023.12 – now | FPT Software Japan | Sub-leader · municipal systems (My Number) · AWS migration, Java, Python, SQL, Oracle |
-| 2022.07 – 2023.10 | NextData | Software engineer · maintenance & enhancement of a large-scale point-management system (Java/Seasar, Oracle, BigQuery) · bug fixing on a Spring Boot + PostgreSQL e-commerce app · internal Python tool (CSV → Excel shift schedules) |
-| 2022.01 – 2022.04 | OneWorld Financial Education Organization | Web developer · company website (PHP, JavaScript, MySQL), responsive design, multilingual support |
+| 2023.12〜現在 | FPTソフトウェアジャパン | サブリーダー・自治体システム標準化／AWS移行（Java・Oracle・AWS・JobCenter） |
+| 2022.07〜2023.10 | ネクストデータ | ポイント管理システムの保守・エンハンス（Java・Oracle・BigQuery）／ECサイトのバグ修正（Spring Boot・PostgreSQL）／勤務表作成ツールの開発（Python） |
+| 2022.01〜2022.04 | OneWorld金融教育機構 | 自社ホームページの開発・保守（PHP・JavaScript・MySQL）、レスポンシブ対応、多言語対応 |
 
-## 🚀 Side projects
+## 🎨 AIを使う前に自分で書いたフロントエンド（2021〜2022年）
 
-| Project | Stack | Notes |
+独学（The Odin Project・freeCodeCamp・Udemy・Coursera）で、コードを一から自分で書いていた時期の作品です。
+特に **faekbook** は一番時間をかけたもので、ログイン、写真の投稿、いいね・コメント、ダークモードなどをReactとFirebaseで実装しました。
+
+| プロジェクト | 技術 | デモ | コード |
+| --- | --- | --- | --- |
+| **faekbook** （Facebookクローン） | React · TypeScript · Firebase · styled-components | [デモ](https://thanh-luan-nguyen.github.io/faekbook) | [コード](https://github.com/thanh-luan-nguyen/faekbook) |
+| **netflix-clone** | Next.js · Tailwind CSS · Vercel | [デモ](https://netflix-clone-flax-eight.vercel.app) | [コード](https://github.com/thanh-luan-nguyen/netflix-clone) |
+| **ECサイト** | React · TypeScript · Redux Toolkit | [デモ](https://thanh-luan-nguyen.github.io/shopping-cart) | [コード](https://github.com/thanh-luan-nguyen/shopping-cart) |
+| 天気アプリ | JavaScript | [デモ](https://thanh-luan-nguyen.github.io/weather-app) | [コード](https://github.com/thanh-luan-nguyen/weather-app) |
+| 履歴書作成アプリ | React · TypeScript | [デモ](https://thanh-luan-nguyen.github.io/cv-builder) | [コード](https://github.com/thanh-luan-nguyen/cv-builder) |
+| 神経衰弱ゲーム | React · TypeScript | [デモ](https://thanh-luan-nguyen.github.io/memory-card-game) | [コード](https://github.com/thanh-luan-nguyen/memory-card-game) |
+| 単体テストの練習 | Jest | — | [コード](https://github.com/thanh-luan-nguyen/testing-practice) |
+| restapi_jpa | Java · Spring · JPA | — | [コード](https://github.com/thanh-luan-nguyen/restapi_jpa) |
+
+## 🤖 最近の個人開発（Claude Codeを活用）
+
+最近はAIと一緒に作ることが多く、設計・レビュー・運用は自分で行っています。
+
+| プロジェクト | 技術 | 内容 |
 | --- | --- | --- |
-| Container P/L tracker | Next.js · Supabase (PostgreSQL) · Vercel | Profit/loss tracking web app used by a small business: real-time sync, CSV import, scheduled jobs with Vercel Cron *(private)* |
-| YouTube auto-dub extension | Chrome Extension (Manifest V3) · Anthropic API · TTS | Dubs YouTube videos into Vietnamese *(private)* |
-| S3Viewer | PowerShell | Desktop GUI for browsing and previewing S3 objects *(private)* |
-| [restapi_jpa](https://github.com/thanh-luan-nguyen/restapi_jpa) | Java · JPA | REST API practice project |
-| [netflix-clone](https://github.com/thanh-luan-nguyen/netflix-clone) | TypeScript · Vercel | [Live demo](https://netflix-clone-flax-eight.vercel.app) |
-| [cms-blog](https://github.com/thanh-luan-nguyen/cms-blog) | TypeScript | Blog site |
+| コンテナ損益管理アプリ | Next.js · Supabase · Vercel | 家族の事業で実際に使っている損益管理ツール（非公開） |
+| YouTube自動吹き替え拡張機能 | Chrome拡張 · Anthropic API · TTS | YouTube動画をベトナム語に吹き替え（非公開） |
+| S3Viewer | PowerShell | S3のファイルを閲覧・プレビューするGUIツール（非公開） |
 
-## 🛠️ Tech stack
+## 🛠️ 技術スタック
 
 **Languages**
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
@@ -80,35 +95,19 @@
 ![Claude](https://img.shields.io/badge/-Claude%20%2F%20Claude%20Code-05122A?style=flat&logo=claude)&nbsp;
 ![Copilot](https://img.shields.io/badge/-Microsoft%20Copilot%20Studio-05122A?style=flat&logo=githubcopilot)
 
-## 📜 Certifications & education
+## 📜 資格・学歴
 
-- **Information Security Management Examination (SG)** — IPA, 2024
-- **Fundamental Information Technology Engineer Examination (FE)** — IPA, 2022
-- **JLPT N1** — 2018
-- **IELTS 7.5** — 2014
-- **B.A., Ritsumeikan Asia Pacific University** — 2019
-
-## 🎯 Currently exploring
-
-- LLM application development (RAG, AI agents)
+- Claude Certified Developer – Foundations（2026年11月）
+- Oracle認定Javaプログラマ Silver SE 17（2026年10月）
+- 情報セキュリティマネジメント試験（2024年）
+- 基本情報技術者試験（2022年）
+- 日本語能力試験 N1（2018年）
+- IELTS 7.5（2014年）
+- 立命館アジア太平洋大学 国際経営学部 卒業（2019年）
 
 <details>
-<summary><b>📚 Early learning projects (2021–2022)</b></summary>
+<summary><b>📚 オンライン講座の修了証</b></summary>
 
-Built while self-studying with The Odin Project, freeCodeCamp, Udemy and Coursera.
-
-| Project | Live demo | Code |
-| --- | --- | --- |
-| faekbook (Facebook clone) | [demo](https://thanh-luan-nguyen.github.io/faekbook) | [code](https://github.com/thanh-luan-nguyen/faekbook) |
-| Shopping website | [demo](https://thanh-luan-nguyen.github.io/shopping-cart) | [code](https://github.com/thanh-luan-nguyen/shopping-cart) |
-| To-do list app | [demo](https://thanh-luan-nguyen.github.io/to-do-list) | [code](https://github.com/thanh-luan-nguyen/to-do-list) |
-| Weather app | [demo](https://thanh-luan-nguyen.github.io/weather-app) | [code](https://github.com/thanh-luan-nguyen/weather-app) |
-| CV builder | [demo](https://thanh-luan-nguyen.github.io/cv-builder) | [code](https://github.com/thanh-luan-nguyen/cv-builder) |
-| Book-keeping app | [demo](https://thanh-luan-nguyen.github.io/book-keeping-app) | [code](https://github.com/thanh-luan-nguyen/book-keeping-app) |
-| Memory card game | [demo](https://thanh-luan-nguyen.github.io/memory-card-game) | [code](https://github.com/thanh-luan-nguyen/memory-card-game) |
-| Unit testing practice (Jest) | — | [code](https://github.com/thanh-luan-nguyen/testing-practice) |
-
-Course certificates:
 [Coursera – HTML, CSS, and JavaScript for Web Developers](https://github.com/thanh-luan-nguyen/thanh-luan-nguyen/raw/main/certificates/%E3%80%90Coursera%E3%80%91%20HTML%2C%20CSS%2C%20and%20Javascript%20for%20Web%20Developers.pdf) ·
 [freeCodeCamp – JavaScript Algorithms and Data Structures](https://github.com/thanh-luan-nguyen/thanh-luan-nguyen/raw/main/certificates/%E3%80%90freeCodeCamp%E3%80%91%20Javascript%20Algorithms%20and%20Data%20Structures.pdf) ·
 [freeCodeCamp – Responsive Web Design](https://github.com/thanh-luan-nguyen/thanh-luan-nguyen/raw/main/certificates/%E3%80%90freeCodeCamp%E3%80%91%20Responsive%20Web%20Design.pdf) ·
@@ -117,5 +116,3 @@ Course certificates:
 [Udemy – The Web Developer Bootcamp 2021](https://github.com/thanh-luan-nguyen/thanh-luan-nguyen/raw/main/certificates/%E3%80%90Udemy%E3%80%91%20The%20Web%20Developer%20Bootcamp%202021.pdf)
 
 </details>
-
-<p align="center">Thanks for stopping by! 🙌</p>
