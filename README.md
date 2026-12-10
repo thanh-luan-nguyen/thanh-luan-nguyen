@@ -27,7 +27,7 @@
 | 2022.07〜2023.10 | ネクストデータ | ポイント管理システムの保守・エンハンス（Java・Oracle・BigQuery）／ECサイトのバグ修正（Spring Boot・PostgreSQL）／勤務表作成ツールの開発（Python） |
 | 2022.01〜2022.04 | OneWorld金融教育機構 | 自社ホームページの開発・保守（PHP・JavaScript・MySQL）、レスポンシブ対応、多言語対応 |
 
-## 🎨 AIを使う前に自分で書いたフロントエンド（2021〜2022年）
+## 🎨 個人プロジェクト（2021〜2022年）
 
 独学（The Odin Project・freeCodeCamp・Udemy・Coursera）で、コードを一から自分で書いていた時期の作品です。
 特に **faekbook** は一番時間をかけたもので、ログイン、写真の投稿、いいね・コメント、ダークモードなどをReactとFirebaseで実装しました。
