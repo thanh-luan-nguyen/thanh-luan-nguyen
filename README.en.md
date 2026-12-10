@@ -27,9 +27,9 @@
 | 2022.07 – 2023.10 | NextData | Point-management system maintenance & enhancement (Java, Oracle, BigQuery) · e-commerce bug fixing (Spring Boot, PostgreSQL) · shift-schedule tool (Python) |
 | 2022.01 – 2022.04 | OneWorld Financial Education Organization | Company website (PHP, JavaScript, MySQL), responsive design, multilingual support |
 
-## 🎨 Frontend I wrote by hand, before AI tools (2021–2022)
+## 🎨 Self-study projects (2021–2022)
 
-Built while self-studying (The Odin Project, freeCodeCamp, Udemy, Coursera), writing every line myself.
+Built while self-studying with The Odin Project, freeCodeCamp, Udemy and others.
 **faekbook** is the one I put the most time into: sign-in, photo uploads, likes and comments, and dark mode, built with React and Firebase.
 
 | Project | Stack | Demo | Code |
