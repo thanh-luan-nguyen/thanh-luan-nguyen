@@ -27,7 +27,7 @@
 | 2022.07〜2023.10 | ネクストデータ | ポイント管理システムの保守・エンハンス（Java・Oracle・BigQuery）／ECサイトのバグ修正（Spring Boot・PostgreSQL）／勤務表作成ツールの開発（Python） |
 | 2022.01〜2022.04 | OneWorld金融教育機構 | 自社ホームページの開発・保守（PHP・JavaScript・MySQL）、レスポンシブ対応、多言語対応 |
 
-## 🎨 個人プロジェクト（2021〜2022年）
+## 🎨 AIを使う前に自分で書いたフロントエンド（2021〜2022年）
 
 独学（The Odin Project・freeCodeCamp・Udemy・Coursera）で、コードを一から自分で書いていた時期の作品です。
 特に **faekbook** は一番時間をかけたもので、ログイン、写真の投稿、いいね・コメント、ダークモードなどをReactとFirebaseで実装しました。
@@ -37,9 +37,7 @@
 | **faekbook** （Facebookクローン） | React · TypeScript · Firebase · styled-components | [デモ](https://thanh-luan-nguyen.github.io/faekbook) | [コード](https://github.com/thanh-luan-nguyen/faekbook) |
 | **netflix-clone** | Next.js · Tailwind CSS · Vercel | [デモ](https://netflix-clone-flax-eight.vercel.app) | [コード](https://github.com/thanh-luan-nguyen/netflix-clone) |
 | **ECサイト** | React · TypeScript · Redux Toolkit | [デモ](https://thanh-luan-nguyen.github.io/shopping-cart) | [コード](https://github.com/thanh-luan-nguyen/shopping-cart) |
-| 天気アプリ | JavaScript | [デモ](https://thanh-luan-nguyen.github.io/weather-app) | [コード](https://github.com/thanh-luan-nguyen/weather-app) |
 | 履歴書作成アプリ | React · TypeScript | [デモ](https://thanh-luan-nguyen.github.io/cv-builder) | [コード](https://github.com/thanh-luan-nguyen/cv-builder) |
-| 神経衰弱ゲーム | React · TypeScript | [デモ](https://thanh-luan-nguyen.github.io/memory-card-game) | [コード](https://github.com/thanh-luan-nguyen/memory-card-game) |
 | 単体テストの練習 | Jest | — | [コード](https://github.com/thanh-luan-nguyen/testing-practice) |
 | restapi_jpa | Java · Spring · JPA | — | [コード](https://github.com/thanh-luan-nguyen/restapi_jpa) |
 

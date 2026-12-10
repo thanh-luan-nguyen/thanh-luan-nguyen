@@ -37,9 +37,7 @@ Built while self-studying (The Odin Project, freeCodeCamp, Udemy, Coursera), wri
 | **faekbook** (Facebook clone) | React · TypeScript · Firebase · styled-components | [demo](https://thanh-luan-nguyen.github.io/faekbook) | [code](https://github.com/thanh-luan-nguyen/faekbook) |
 | **netflix-clone** | Next.js · Tailwind CSS · Vercel | [demo](https://netflix-clone-flax-eight.vercel.app) | [code](https://github.com/thanh-luan-nguyen/netflix-clone) |
 | **Shopping website** | React · TypeScript · Redux Toolkit | [demo](https://thanh-luan-nguyen.github.io/shopping-cart) | [code](https://github.com/thanh-luan-nguyen/shopping-cart) |
-| Weather app | JavaScript | [demo](https://thanh-luan-nguyen.github.io/weather-app) | [code](https://github.com/thanh-luan-nguyen/weather-app) |
 | CV builder | React · TypeScript | [demo](https://thanh-luan-nguyen.github.io/cv-builder) | [code](https://github.com/thanh-luan-nguyen/cv-builder) |
-| Memory card game | React · TypeScript | [demo](https://thanh-luan-nguyen.github.io/memory-card-game) | [code](https://github.com/thanh-luan-nguyen/memory-card-game) |
 | Unit testing practice | Jest | — | [code](https://github.com/thanh-luan-nguyen/testing-practice) |
 | restapi_jpa | Java · Spring · JPA | — | [code](https://github.com/thanh-luan-nguyen/restapi_jpa) |
 
